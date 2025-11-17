@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تجربة الأصوات</title>
+</head>
+<body>
+    <h1>مرحبا بك في صفحة الأصوات</h1>
+    <p>إضغط على زر التشغيل للاستماع:</p>
+
+    <audio controls>
+      <source src="son1.mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <audio controls>
+      <source src="son2.mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <audio controls>
+      <source src="son3.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
